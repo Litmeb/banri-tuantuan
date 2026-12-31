@@ -1,0 +1,17 @@
+node_modules/
+.build/
+harmony/.hvigor/
+harmony/oh_modules/
+harmony/**/build/
+harmony/local.properties
+harmony/**/signing/
+*.p12
+*.p7b
+*.cer
+*.jks
+*.keystore
+*.hap
+/*.zip
+.idea/
+.env
+.env.*

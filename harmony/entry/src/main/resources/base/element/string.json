@@ -1,0 +1,4 @@
+{"string":[
+  {"name":"voice_reason","value":"在你主动说话时，离线识别团团指令和计划，不保存录音"},
+  {"name":"motion_reason","value":"在一起运动时，用前置相机在本机识别动作，不保存画面"},
+  {"name":"app_name","value":"伴日·团团"},{"name":"module_desc","value":"陪你慢慢长大的生活小伙伴"},{"name":"location_reason","value":"在你同意时读取当前位置，仅用于本机宠物旅行外观判断"},{"name":"reminder_reason","value":"倒计时结束时由系统提醒你，不需要应用一直运行"}]}

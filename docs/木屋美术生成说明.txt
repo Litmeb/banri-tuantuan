@@ -1,0 +1,24 @@
+伴日·团团 — 聊天室木屋
+
+生成方式：内置 image_gen 工具（非 CLI），2026-10-07。
+图片：preview/assets/chat_cabin.png；1330 × 1182；约 2.63 MiB。
+原生资源：harmony/entry/src/main/resources/base/media/chat_cabin.png。
+源图为无火焰的木屋；火炉动画不是连续帧图片。
+
+最终生成提示词（原文）：
+Create a beautiful production-ready background for a cozy mobile virtual-pet chat room: a warm wooden cabin interior viewed straight from above, orthographic top-down game environment, approximately 9:8 aspect ratio. Soft richly detailed storybook painting, honey oak floorboards, warm cream, muted sage green and apricot palette. Entire rectangular room visible, walls confined to the perimeter. Keep the central 70 percent of the floor spacious and clear for walking pets, with a subtle flat woven oval rug. Furniture tucked against edges: a charming bookcase with colorful books along upper left wall, a few neatly stacked books and a small potted plant, cushions at an edge. At upper right, centered approximately 77 percent across and 17 percent down the image, put a small round open-top cast-iron wood stove on a stone hearth: its exposed dark oval fire bed and a few logs must be visible from above. The stove is UNLIT: no flames, no embers, no sparks and no baked fire glow, because animated fire will be drawn by code in this opening. Clear readable furniture silhouettes, tactile wood and stone textures, soft ambient shadows, inviting and adorable without being cluttered. No characters, no pets, no lettering, no UI, no icons, no perspective or isometric view, no roof. Finished polished full-bleed environment illustration.
+
+实现：
+CabinPainter.ets 为原生与浏览器共享的火焰绘制源，build-preview.mjs 自动输出 preview/cabin.js。
+7 层独立火焰，使用连续时间扰动和渐变内芯；10 个程序化火星，无逐粒子节点。
+炉口锚点为原图 (994,163)，地面暖光 (986,188)。背景与火焰共用等比缩放，避免缩放漂移。
+房间原有 720 × 640 逻辑空间等比映射到中央空地，角色圆形碰撞及移动速度规则不变。
+修正俯视宠物步幅使用未归一化速度导致的肢体过度偏移；步幅按速度 / 160 限幅。
+关闭装饰动画保持静态炉火，后台不绘制，离开页面不保留画布。未新增声音。
+
+验证：
+npm test：18 项通过。
+npm run typecheck：现有 domain TypeScript 检查通过（不代表原生 ArkTS 构建）。
+node tools/browser-test.mjs：双标签页聊天、移动、离开及页面交互通过。
+node tools/capture-cabin.mjs：动态、静态开关、小屏、聊天气泡与页面清理检查。
+原生源码及资源已同步；本机无鸿蒙 SDK / 真机，因此未宣称原生编译或真机验证通过。

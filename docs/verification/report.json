@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "four pages",
+    "explicit demo records",
+    "plan add/persist/complete",
+    "countdown completion",
+    "two-tab authoritative room",
+    "chat delivery",
+    "joystick release",
+    "host departure",
+    "360px layout"
+  ],
+  "errors": []
+}

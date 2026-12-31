@@ -1,0 +1,5 @@
+{
+  "name": "banri-tuantuan", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "test": "node tools/build-preview.mjs && node --test tests/*.test.mjs", "build:preview": "node tools/build-preview.mjs", "preview": "node tools/preview-server.mjs", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "typescript": "~5.9.3" }
+}

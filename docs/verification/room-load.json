@@ -1,0 +1,24 @@
+{
+  "environment": "Windows desktop, Edge headless, 390x844 CSS px; Canvas command submission, not GPU frame time or phone benchmark",
+  "version": "154.0.4258.53",
+  "roomClients": 8,
+  "chatMessages": 7,
+  "renderSamples": 240,
+  "perf": [
+    {
+      "pets": 1,
+      "meanMs": 0.013333333345750967,
+      "p95Ms": 0.10000000894069672
+    },
+    {
+      "pets": 4,
+      "meanMs": 0.0474999999627471,
+      "p95Ms": 0.10000000894069672
+    },
+    {
+      "pets": 8,
+      "meanMs": 0.10458333330849806,
+      "p95Ms": 0.20000000298023224
+    }
+  ]
+}
